@@ -1,0 +1,1 @@
+Este projeto explora o dataset histórico do Campeonato Brasileiro (2003 - 2023). O objetivo foi transformar dados brutos de partidas, gols e cartões em insights sobre o desempenho dos clubes, comportamento tático (fator casa) e perfis disciplinares.
